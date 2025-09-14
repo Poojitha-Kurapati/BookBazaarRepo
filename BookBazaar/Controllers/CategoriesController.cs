@@ -129,6 +129,7 @@ namespace BookBazaar.Controllers
             if (category == null)
             {
                 return NotFound();
+
             }
 
             return View(category);
